@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="528" viewBox="0 0 1170 528" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="389" y="30" width="392" height="234" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="585" y="50" text-anchor="middle" font-weight="bold" font-size="14">Funcionario</text>
+<line x1="389" y1="60" x2="781" y2="60" stroke="#222"/>
+<text x="399" y="78" font-size="13">- nome : String</text>
+<text x="399" y="98" font-size="13">- salario : double</text>
+<line x1="389" y1="112" x2="781" y2="112" stroke="#222"/>
+<text x="399" y="130" font-size="13">+ Funcionario(nome : String, salario : double)</text>
+<text x="399" y="150" font-size="13">+ getNome() : String</text>
+<text x="399" y="170" font-size="13">+ setNome(nome : String) : void</text>
+<text x="399" y="190" font-size="13">+ getSalario() : double</text>
+<text x="399" y="210" font-size="13">+ setSalario(salario : double) : void</text>
+<text x="399" y="230" font-size="13">+ calcularSalario() : double</text>
+<text x="399" y="250" font-size="13">+ exibirDados() : void</text>
+<line x1="585" y1="280" x2="585" y2="304" stroke="#222" stroke-width="1.5"/>
+<polygon points="575,282 595,282 585,264" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="344" width="520" height="154" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="300" y="364" text-anchor="middle" font-weight="bold" font-size="14">Gerente</text>
+<line x1="40" y1="374" x2="560" y2="374" stroke="#222"/>
+<text x="50" y="392" font-size="13">- bonus : double</text>
+<line x1="40" y1="406" x2="560" y2="406" stroke="#222"/>
+<text x="50" y="424" font-size="13">+ Gerente(nome : String, salario : double, bonus : double)</text>
+<text x="50" y="444" font-size="13">+ getBonus() : double</text>
+<text x="50" y="464" font-size="13">+ setBonus(bonus : double) : void</text>
+<text x="50" y="484" font-size="13">+ calcularSalario() : double</text>
+<line x1="300" y1="304" x2="300" y2="344" stroke="#222" stroke-width="1.5"/>
+<rect x="610" y="344" width="520" height="154" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="870" y="364" text-anchor="middle" font-weight="bold" font-size="14">Vendedor</text>
+<line x1="610" y1="374" x2="1130" y2="374" stroke="#222"/>
+<text x="620" y="392" font-size="13">- comissao : double</text>
+<line x1="610" y1="406" x2="1130" y2="406" stroke="#222"/>
+<text x="620" y="424" font-size="13">+ Vendedor(nome : String, salario : double, comissao : double)</text>
+<text x="620" y="444" font-size="13">+ getComissao() : double</text>
+<text x="620" y="464" font-size="13">+ setComissao(comissao : double) : void</text>
+<text x="620" y="484" font-size="13">+ calcularSalario() : double</text>
+<line x1="870" y1="304" x2="870" y2="344" stroke="#222" stroke-width="1.5"/>
+<line x1="300" y1="304" x2="870" y2="304" stroke="#222" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1362" height="548" viewBox="0 0 1362 548" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="509" y="30" width="344" height="234" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="681" y="50" text-anchor="middle" font-weight="bold" font-size="14">Produto</text>
+<line x1="509" y1="60" x2="853" y2="60" stroke="#222"/>
+<text x="519" y="78" font-size="13">- nome : String</text>
+<text x="519" y="98" font-size="13">- preco : double</text>
+<line x1="509" y1="112" x2="853" y2="112" stroke="#222"/>
+<text x="519" y="130" font-size="13">+ Produto(nome : String, preco : double)</text>
+<text x="519" y="150" font-size="13">+ getNome() : String</text>
+<text x="519" y="170" font-size="13">+ setNome(nome : String) : void</text>
+<text x="519" y="190" font-size="13">+ getPreco() : double</text>
+<text x="519" y="210" font-size="13">+ setPreco(preco : double) : void</text>
+<text x="519" y="230" font-size="13">+ calcularDesconto() : double</text>
+<text x="519" y="250" font-size="13">+ exibirProduto() : void</text>
+<line x1="681" y1="280" x2="681" y2="304" stroke="#222" stroke-width="1.5"/>
+<polygon points="671,282 691,282 681,264" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="344" width="616" height="174" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="364" text-anchor="middle" font-weight="bold" font-size="14">ProdutoEletronico</text>
+<line x1="40" y1="374" x2="656" y2="374" stroke="#222"/>
+<text x="50" y="392" font-size="13">- garantiaMeses : int</text>
+<line x1="40" y1="406" x2="656" y2="406" stroke="#222"/>
+<text x="50" y="424" font-size="13">+ ProdutoEletronico(nome : String, preco : double, garantiaMeses : int)</text>
+<text x="50" y="444" font-size="13">+ getGarantiaMeses() : int</text>
+<text x="50" y="464" font-size="13">+ setGarantiaMeses(garantiaMeses : int) : void</text>
+<text x="50" y="484" font-size="13">+ calcularDesconto() : double</text>
+<text x="50" y="504" font-size="13">+ exibirProduto() : void</text>
+<line x1="348" y1="304" x2="348" y2="344" stroke="#222" stroke-width="1.5"/>
+<rect x="706" y="344" width="616" height="174" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="1014" y="364" text-anchor="middle" font-weight="bold" font-size="14">ProdutoAlimenticio</text>
+<line x1="706" y1="374" x2="1322" y2="374" stroke="#222"/>
+<text x="716" y="392" font-size="13">- dataValidade : String</text>
+<line x1="706" y1="406" x2="1322" y2="406" stroke="#222"/>
+<text x="716" y="424" font-size="13">+ ProdutoAlimenticio(nome : String, preco : double, dataValidade : String)</text>
+<text x="716" y="444" font-size="13">+ getDataValidade() : String</text>
+<text x="716" y="464" font-size="13">+ setDataValidade(dataValidade : String) : void</text>
+<text x="716" y="484" font-size="13">+ calcularDesconto() : double</text>
+<text x="716" y="504" font-size="13">+ exibirProduto() : void</text>
+<line x1="1014" y1="304" x2="1014" y2="344" stroke="#222" stroke-width="1.5"/>
+<line x1="348" y1="304" x2="1014" y2="304" stroke="#222" stroke-width="1.5"/>
+</svg>

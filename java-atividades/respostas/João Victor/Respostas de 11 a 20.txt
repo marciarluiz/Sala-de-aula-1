@@ -1,0 +1,10 @@
+11-b Classe é o modelo que define atributos e comportamentos dos objetos.
+12-c O saldo só muda por métodos da própria classe, o que é encapsulamento.
+13-e Professor e Aluno reaproveitam o que Pessoa define, isso é herança.
+14-a A mesma operação com comportamentos diferentes conforme o objeto é polimorfismo.
+15-d A UML é uma linguagem visual padronizada para especificar, visualizar e documentar sistemas.
+16-b + é público, - é privado e # é protegido.
+17-c Atributos privados e métodos públicos.
+18-a Um usuário tem de 0 a vários empréstimos, e cada empréstimo tem exatamente 1 usuário (1 para 0..*).
+19-e Casos de uso mostram funcionalidades e atores, classes mostram classes e relacionamentos, e sequência mostra interações no tempo.
+20-b Cachorro herda de Animal e sobrescreve emitirSom(), então imprime "Au au!".
