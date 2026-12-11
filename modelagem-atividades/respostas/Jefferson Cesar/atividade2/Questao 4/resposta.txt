@@ -1,0 +1,27 @@
+ATIVIDADE 2 - MODELAGEM
+QUESTÃO 4 - SEQUÊNCIA
+
+Processo: solicitação de empréstimo de um exemplar.
+
+Participantes:
+- Usuário
+- Sistema
+- Exemplar
+- Emprestimo
+
+Sequência de mensagens:
+
+1. Usuário solicitaEmprestimo(exemplar) ao Sistema.
+2. Sistema solicita verificarDisponibilidade() ao Exemplar.
+3. Exemplar retorna o resultado da disponibilidade (disponivel: boolean).
+
+Se o exemplar estiver disponível:
+4. Sistema verifica a autorização do usuário com verificarAutorizacao(usuario).
+5. Sistema registra o empréstimo com registrarEmprestimo(usuario, exemplar).
+6. Sistema confirma o empréstimo ao Usuário.
+
+Se o exemplar estiver indisponível:
+4. O Sistema informa ao Usuário que o exemplar está indisponível.
+
+Observação:
+O diagrama da atividade apresenta os dois caminhos alternativos: exemplar disponível e exemplar indisponível.
