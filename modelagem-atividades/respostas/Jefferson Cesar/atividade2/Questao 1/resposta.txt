@@ -1,0 +1,28 @@
+ATIVIDADE 2 - MODELAGEM
+QUESTÃO 1 - REQUISITOS
+
+1. Problema identificado
+Os empréstimos são registrados manualmente. Isso dificulta o controle dos livros disponíveis, dos usuários cadastrados e das datas de devolução, que permitem identificar atrasos.
+
+2. Atores do sistema
+- Usuário: consulta livros, solicita empréstimos e realiza devoluções.
+- Bibliotecário: cadastra livros, controla exemplares e consulta empréstimos em atraso.
+
+3. Requisitos funcionais
+- RF01: O sistema deve permitir que o usuário consulte livros.
+- RF02: O sistema deve permitir que o usuário realize o empréstimo de um exemplar.
+- RF03: O sistema deve permitir a devolução de um exemplar.
+- RF04: O sistema deve permitir que o bibliotecário cadastre livros e controle seus exemplares.
+- RF05: O sistema deve permitir que o bibliotecário consulte os empréstimos em atraso.
+- RF06: O sistema deve manter o cadastro de usuários.
+
+4. Requisitos não funcionais
+- RNF01: A interface deve ser simples, para que usuários sem treinamento consigam consultar e emprestar.
+- RNF02: Somente o bibliotecário autenticado pode cadastrar livros e consultar atrasos, e os dados dos usuários devem ser protegidos.
+
+5. Regras de negócio do empréstimo
+- O exemplar precisa estar disponível, e um exemplar emprestado não pode ser emprestado novamente.
+- O usuário precisa estar cadastrado e autorizado a emprestar.
+- Cada empréstimo registra a data do empréstimo e a data prevista de devolução, definida por um prazo padrão.
+- Ao devolver, o exemplar volta a ficar disponível.
+- Um empréstimo é considerado em atraso quando a data atual passa da data de devolução e o exemplar não foi devolvido.

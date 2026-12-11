@@ -1,0 +1,19 @@
+ATIVIDADE 2 - MODELAGEM
+QUESTÃO 2 - CASOS DE USO
+
+Sistema: Sistema de Biblioteca
+
+Atores e casos de uso:
+
+1. Usuário
+- Consultar livros.
+- Realizar empréstimo.
+- Devolver exemplar.
+
+2. Bibliotecário
+- Cadastrar livro.
+- Consultar empréstimos em atraso.
+
+Descrição:
+O Usuário interage com as funções de consulta de livros, realização de empréstimo e devolução de exemplar.
+O Bibliotecário interage com as funções de cadastro de livros e consulta de empréstimos em atraso.

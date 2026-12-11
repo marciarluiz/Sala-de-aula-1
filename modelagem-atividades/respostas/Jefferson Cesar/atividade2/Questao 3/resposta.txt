@@ -1,0 +1,36 @@
+ATIVIDADE 2 - MODELAGEM
+QUESTÃO 3 - CLASSES
+
+1. Classes e métodos
+
+Livro
+- cadastrarLivro()
+- consultarLivro()
+
+Exemplar
+- verificarDisponibilidade()
+- marcarEmprestado()
+- marcarDisponivel()
+
+Usuario
+- consultarLivros()
+- verificarAutorizacao()
+
+Emprestimo
+- registrarEmprestimo()
+- registrarDevolucao()
+- calcularDataDevolucao()
+- estaAtrasado()
+
+2. Associação entre Livro e Exemplar
+É uma associação de um para muitos. Um livro (a obra) possui vários exemplares físicos, e cada exemplar pertence a um único livro. Algumas turmas representam isso como composição, porque o exemplar não existe sem o livro. Pergunte ao professor se ele quer essa variação.
+
+3. Associação entre Usuario e Emprestimo
+Também é uma associação de um para muitos. O usuário realiza empréstimos e cada empréstimo pertence a um único usuário.
+
+4. Um exemplar pode estar relacionado a nenhum, um ou vários empréstimos.
+
+5. Multiplicidades
+- Livro 1 — 1..* Exemplar
+- Usuario 1 — 0..* Emprestimo
+- Exemplar 1 — 0..* Emprestimo
