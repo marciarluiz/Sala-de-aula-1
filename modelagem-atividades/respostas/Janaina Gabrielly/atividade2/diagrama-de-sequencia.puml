@@ -1,0 +1,23 @@
+@startuml
+actor Usuário
+participant Sistema
+participant Exemplar
+participant Emprestimo
+
+Usuário -> Sistema : solicitar empréstimo
+Sistema -> Exemplar : verificarDisponibilidade()
+Exemplar --> Sistema : disponível ou indisponível
+
+alt exemplar disponível
+  Sistema -> Sistema : verificar se o usuário está autorizado
+  alt usuário autorizado
+    Sistema -> Emprestimo : registrarEmprestimo()
+    Sistema -> Exemplar : emprestar()
+    Sistema --> Usuário : empréstimo confirmado
+  else usuário não autorizado
+    Sistema --> Usuário : empréstimo negado
+  end
+else exemplar indisponível
+  Sistema --> Usuário : exemplar indisponível
+end
+@enduml

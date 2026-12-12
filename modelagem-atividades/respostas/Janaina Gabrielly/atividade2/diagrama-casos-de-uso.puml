@@ -1,0 +1,19 @@
+@startuml
+left to right direction
+actor Usuário
+actor Bibliotecário
+
+rectangle "Sistema de Biblioteca" {
+  usecase "Consultar livros" as UC1
+  usecase "Realizar empréstimo" as UC2
+  usecase "Devolver exemplar" as UC3
+  usecase "Cadastrar livro" as UC4
+  usecase "Consultar empréstimos em atraso" as UC5
+}
+
+Usuário --> UC1
+Usuário --> UC2
+Usuário --> UC3
+Bibliotecário --> UC4
+Bibliotecário --> UC5
+@enduml
