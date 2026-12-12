@@ -1,0 +1,285 @@
+Etapa 1 — Identificação dos requisitos
+Problema principal que o sistema pretende resolver
+Atualmente, a biblioteca da instituição registra os empréstimos de livros de forma manual, o
+que dificulta o controle dos exemplares disponíveis, dos usuários cadastrados e das datas de
+devolução. Esse controle informal provoca registros perdidos, atrasos não visualizados,
+consultas lentas e dificuldade para saber se um título pode ser emprestado. O sistema
+informatizado pretende resolver esse problema ao centralizar os dados de livros, exemplares,
+usuários e empréstimos, permitindo consultar a disponibilidade de um livro, registrar
+empréstimos e devoluções e acompanhar prazos e empréstimos em atraso com maior
+confiabilidade.
+Atores que interagem com o sistema
+ Usuário (leitor ou aluno da instituição): consulta livros no acervo, solicita e realiza
+empréstimos, devolve exemplares e consulta a situação de seus próprios empréstimos e as
+datas de devolução.
+ Bibliotecário (funcionário responsável pela biblioteca): cadastra livros e exemplares,
+registra empréstimos e devoluções, valida a situação do usuário, consulta os empréstimos
+em atraso e controla a disponibilidade do acervo.
+O próprio sistema não é considerado um ator: ele representa as funcionalidades descritas
+dentro da fronteira do diagrama de casos de uso.
+1
+Requisitos funcionais
+Requisitos funcionais descrevem as funcionalidades que o sistema deve oferecer. Foram
+identificados os seguintes:
+Tabela 1 — Requisitos funcionais do sistema
+Código Requisito funcional Descrição
+RF01 Consultar livros
+Permite buscar livros por título,
+autor ou ISBN e visualizar a
+disponibilidade dos exemplares.
+RF02 Realizar empréstimo
+Registra o empréstimo de um
+exemplar para um usuário
+cadastrado, gerando a data de
+empréstimo e a data prevista de
+devolução.
+RF03 Registrar devolução
+Registra a devolução de um
+exemplar e atualiza o seu status
+para disponível.
+RF04 Cadastrar livros e exemplares
+Cadastra os livros (título, autor e
+ISBN) e os seus exemplares
+(código e status de
+disponibilidade).
+RF05 Consultar empréstimos em atraso
+Lista os empréstimos cuja data
+prevista de devolução já foi
+ultrapassada.
+RF06 Manter cadastro de usuários
+Cadastra, consulta e atualiza os
+usuários (nome, matrícula e
+situação regular ou irregular).
+RF07 Consultar situação de
+empréstimos
+Permite ao usuário visualizar os
+seus empréstimos vigentes, com
+os respectivos exemplares e datas
+de devolução.
+Requisitos não funcionais
+Requisitos não funcionais descrevem qualidades e restrições do sistema. Destacam-se:
+Tabela 2 — Requisitos não funcionais do sistema
+Código Requisito não funcional Descrição
+RNF01 Usabilidade
+Interface clara e objetiva,
+adequada a leitores e funcionários
+com pouca experiência com
+sistemas, com consultas que
+devem responder em poucos
+segundos.
+2
+Código Requisito não funcional Descrição
+RNF02 Segurança e controle de acesso
+As operações de cadastro e de
+registro de empréstimos são
+restritas ao bibliotecário; o
+usuário acessa apenas a consulta
+e os dados dos seus próprios
+empréstimos.
+RNF03 Integridade e consistência dos
+dados
+Impede o empréstimo de
+exemplar indisponível e garante
+que status, datas de empréstimo e
+de devolução sejam atualizados
+de forma consistente.
+Regras de negócio para o empréstimo de livros
+1. Somente usuários cadastrados e com situação regular (sem multas ou empréstimos em
+atraso) podem realizar empréstimos.
+2. O exemplar deve estar disponível; um exemplar com empréstimo em aberto não pode
+ser emprestado novamente antes da devolução.
+3. Cada empréstimo vincula um usuário, um exemplar, a data de empréstimo e a data
+prevista de devolução.
+4. O empréstimo segue um prazo padrão (por exemplo, 7 dias corridos); a data de
+devolução é calculada a partir da data de empréstimo.
+5. Há um limite de exemplares emprestados simultaneamente por usuário (por exemplo,
+3 exemplares), conforme a política da biblioteca.
+6. A ultrapassagem da data de devolução configura atraso, que pode gerar multa e
+bloquear novos empréstimos até a regularização.
+7. Na devolução, o exemplar retorna ao status disponível e o registro do empréstimo é
+atualizado com a data efetiva de devolução.
+8. A renovação só é permitida quando não houver reserva do exemplar por outro usuário
+e o usuário estiver em situação regular.
+Etapa 2 — Diagrama de Casos de Uso (apoio textual)
+No diagrama de casos de uso, os atores Usuário e Bibliotecário participam dos seguintes casos
+de uso:
+Tabela 3 — Atores e casos de uso
+3
+Ator Casos de uso em que participa Finalidade
+Usuário
+Consultar livros; realizar
+empréstimo; devolver exemplar;
+consultar a situação dos seus
+empréstimos.
+Busca o acervo, solicita e entrega
+o exemplar e acompanha os seus
+prazos de devolução.
+Bibliotecário
+Consultar livros; realizar
+empréstimo; devolver exemplar;
+cadastrar livro; consultar
+empréstimos em atraso.
+Operacionaliza o empréstimo e a
+devolução, mantém o cadastro do
+acervo e controla os atrasos.
+Observação: o caso de uso «Realizar empréstimo» inclui («include») os fluxos internos
+«Verificar disponibilidade do exemplar» e «Validar situação do usuário»; «Devolver
+exemplar» inclui «Atualizar status do exemplar». Esses fluxos internos não são atores, mas
+etapas dos casos de uso principais.
+Etapa 3 — Diagrama de Classes (respostas às questões escritas)
+Questão 1 — Métodos de cada classe
+Com base nos atributos indicados no enunciado, cada classe deve possuir os seguintes
+métodos. No diagrama UML, o sinal (+) representa membro público e o sinal (−) representa
+atributo privado, conforme a notação apresentada em aula.
+Tabela 4 — Classes, atributos e métodos do sistema
+Classe Atributos Métodos
+Livro
+− título : String
+− autor : String
+− ISBN : String
++ cadastrarLivro() : void
++ consultarLivro() : Livro
++ atualizarLivro() : void
++ excluirLivro() : void
++ getTitulo() : String
++ getAutor() : String
++ getISBN() : String
+Exemplar − código : String
+− disponível : boolean
++ marcarComoEmprestado() :
+void
++ marcarComoDisponivel() :
+void
++ verificarDisponibilidade() :
+boolean
++ getCodigo() : String
++ isDisponivel() : boolean
+Usuário − nome : String
+− matrícula : String
++ cadastrarUsuario() : void
++ consultarUsuario() : Usuário
++ atualizarSituacao() : void
++ getNome() : String
++ getMatricula() : String
+4
+Classe Atributos Métodos
+Empréstimo − dataEmpréstimo : LocalDate
+− dataDevolução : LocalDate
++ registrarEmprestimo() : void
++ registrarDevolucao() : void
++ verificarAtraso() : boolean
++ getDataEmprestimo() :
+LocalDate
++ getDataDevolucao() :
+LocalDate
+Questão 2 — Relacionamento entre Livro e Exemplar
+Trata-se de uma associação (agregação) do tipo um-para-muitos (1 para muitos): um Livro
+corresponde à obra — título, autor e ISBN — e pode possuir vários Exemplares, que são as
+cópias físicas do livro identificadas por um código. Cada Exemplar pertence a exatamente um
+Livro. Como o exemplar não existe isoladamente da obra, a relação também pode ser
+representada como composição; no diagrama didático, a agregação com a multiplicidade 1 no
+lado do Livro e 0..* no lado do Exemplar é suficiente para expressar o relacionamento.
+Questão 3 — Relacionamento entre Usuário e Empréstimo
+É uma associação um-para-muitos: um Usuário pode estar associado a vários Empréstimos ao
+longo do tempo, enquanto cada Empréstimo pertence a exatamente um Usuário. O
+Empréstimo funciona como o registro formal da operação e também se vincula ao Exemplar
+emprestado; por isso, pode ser entendido como uma classe de associação entre Usuário e
+Exemplar.
+Questão 4 — Um usuário pode ter vários empréstimos?
+Sim. Um usuário pode ter vários empréstimos: simultaneamente, respeitando o limite de
+exemplares estabelecido pela regra de negócio, e ao longo do tempo, no histórico de
+empréstimos e devoluções. No diagrama, isso é representado pela multiplicidade 0..* no lado
+de Empréstimo junto ao Usuário; nas consultas operacionais, considera-se apenas os
+empréstimos vigentes, enquanto o histórico preserva os empréstimos já encerrados.
+Questão 5 — Como representar as multiplicidades entre as classes
+As multiplicidades são indicadas junto às extremidades da linha de associação, e informam
+quantos objetos de uma classe se relacionam com um objeto da classe oposta. As notações
+mais utilizadas são: 1 (exatamente um), 0..1 (zero ou um), * (zero ou mais) e 1..* (um ou
+mais). No sistema, as multiplicidades ficam assim representadas:
+Tabela 5 — Multiplicidades das associações
+5
+Associação Multiplicidades Significado
+Livro — Exemplar Livro: 1
+Exemplar: 0..*
+Um livro possui zero ou mais
+exemplares; cada exemplar
+pertence a um único livro.
+Usuário — Empréstimo Usuário: 1
+Empréstimo: 0..*
+Um usuário possui zero ou mais
+empréstimos; cada empréstimo
+pertence a um único usuário.
+Exemplar — Empréstimo Exemplar: 1
+Empréstimo: 0..*
+Um exemplar pode gerar vários
+empréstimos ao longo do tempo;
+cada empréstimo refere-se a um
+único exemplar.
+Etapa 4 — Diagrama de Sequência (descrição do processo de empréstimo)
+Os participantes da interação são: Usuário (ator que solicita o empréstimo),
+Bibliotecário/Sistema (controla a operação), Exemplar (registro da cópia física) e Empréstimo
+(registro formal da operação).
+Fluxo principal — empréstimo realizado com sucesso
+1. O usuário solicita o empréstimo: envia ao sistema (ou ao bibliotecário) a sua matrícula
+e o código do exemplar desejado — mensagem: solicitarEmprestimo(matricula,
+codigoExemplar).
+2. O sistema verifica a disponibilidade do exemplar: consulta o objeto Exemplar e avalia
+o atributo disponível; se estiver disponível, o fluxo segue.
+3. O sistema verifica se o usuário está autorizado a emprestar: consulta o cadastro do
+Usuário, confirmando situação regular, ausência de multas ou atrasos e respeito ao
+limite de exemplares simultâneos.
+4. O empréstimo é registrado: é criado o objeto Empréstimo com dataEmpréstimo (data
+atual) e dataDevolução (data atual somada ao prazo de empréstimo); o Exemplar passa
+para o status emprestado e o registro do Usuário é atualizado.
+5. O sistema confirma a operação ao usuário: envia a mensagem de confirmação com o
+exemplar emprestado e a data prevista de devolução; o bibliotecário, então, entrega o
+exemplar ao usuário.
+Fluxo alternativo A — exemplar não disponível
+No passo 2, se o atributo disponível for false (exemplar já emprestado, extraviado ou
+indisponível), o sistema não cria o empréstimo: informa ao usuário que o exemplar não está
+6
+disponível, sugere a consulta de outro exemplar ou título, ou a reserva do exemplar, e a
+operação é encerrada.
+Fluxo alternativo B — usuário não autorizado
+No passo 3, se o usuário estiver com empréstimo em atraso, multa pendente ou quantidade de
+exemplares simultâneos acima do limite, o sistema nega o empréstimo, informa o motivo e
+orienta a regularização do cadastro; a operação é encerrada.
+Resumo das mensagens do fluxo principal
+Tabela 6 — Mensagens trocadas no empréstimo
+Passo Mensagem Origem → Destino Resultado
+1 solicitarEmprestimo(mat
+ricula, codigoExemplar)
+Usuário →
+Sistema/Bibliotecário
+Abertura da solicitação
+de empréstimo.
+2 verificarDisponibilidade
+(codigoExemplar) Sistema → Exemplar Retorno disponível =
+true ou false.
+3 validarUsuario(matricul
+a) Sistema → Usuário Retorno de autorizado
+ou não autorizado.
+4
+registrarEmprestimo() /
+marcarComoEmprestado
+()
+Sistema →
+Empréstimo / Exemplar
+Empréstimo criado e
+status do exemplar
+alterado.
+5 confirmarEmprestimo(d
+ataDevolucao) Sistema → Usuário
+Confirmação da
+operação com o prazo de
+devolução.
+Considerações finais
+As etapas se encadeam entre si: os requisitos identificados na Etapa 1 definem os casos de uso
+da Etapa 2; os casos de uso revelam as classes, atributos e métodos modelados na Etapa 3; e o
+diagrama de sequência da Etapa 4 mostra, ao longo do tempo, como os objetos dessas classes
+colaboram para executar o principal caso de uso, que é o empréstimo de um exemplar.
+
+
+
+
+
