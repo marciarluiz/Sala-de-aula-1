@@ -1,0 +1,11 @@
+=== Cachorro ===
+Nome: Rex
+Idade: 4 anos
+Raça: Labrador
+Au au!
+
+=== Gato ===
+Nome: Mimi
+Idade: 2 anos
+Cor: Branca
+Miau!

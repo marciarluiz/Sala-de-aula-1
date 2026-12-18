@@ -1,0 +1,25 @@
+=== Televisão ===
+Marca: Samsung
+Estado: Desligado
+Canal: 7
+Televisão ligada no canal 7
+Marca: Samsung
+Estado: Ligado
+Canal: 7
+Dispositivo desligado.
+Marca: Samsung
+Estado: Desligado
+Canal: 7
+
+=== Computador ===
+Marca: Dell
+Estado: Desligado
+Sistema operacional: Windows 11
+Computador iniciando o sistema operacional Windows 11
+Marca: Dell
+Estado: Ligado
+Sistema operacional: Windows 11
+Dispositivo desligado.
+Marca: Dell
+Estado: Desligado
+Sistema operacional: Windows 11

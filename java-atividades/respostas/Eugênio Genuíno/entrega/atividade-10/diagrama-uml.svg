@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1129" height="476" viewBox="0 0 1129 476" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="273.0" y1="306.0" x2="549.5" y2="201.6" stroke="#333" stroke-width="1.5"/>
+<polygon points="564.5,196.0 552.7,210.1 546.4,193.2" fill="white" stroke="#333" stroke-width="1.5"/>
+<line x1="852.5" y1="306.0" x2="579.4" y2="201.7" stroke="#333" stroke-width="1.5"/>
+<polygon points="564.5,196.0 582.7,193.3 576.2,210.1" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="355.5" y="20.0" width="418" height="176" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="564.5" y="37.0" text-anchor="middle" font-weight="bold">Transporte</text>
+<line x1="355.5" y1="46.0" x2="773.5" y2="46.0" stroke="#6c8ebf"/>
+<text x="363.5" y="63.0">- modelo : String</text>
+<text x="363.5" y="81.0">- capacidadePassageiros : int</text>
+<line x1="355.5" y1="94.0" x2="773.5" y2="94.0" stroke="#6c8ebf"/>
+<text x="363.5" y="111.0">+ Transporte(modelo : String, capacidadePassageiros : int)</text>
+<text x="363.5" y="129.0">+ getModelo() : String</text>
+<text x="363.5" y="147.0">+ getCapacidadePassageiros() : int</text>
+<text x="363.5" y="165.0">+ mover() : void</text>
+<text x="363.5" y="183.0">+ exibirInformacoes() : void</text>
+<rect x="20.0" y="306.0" width="506" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="273.0" y="323.0" text-anchor="middle" font-weight="bold">Onibus</text>
+<line x1="20.0" y1="332.0" x2="526.0" y2="332.0" stroke="#6c8ebf"/>
+<text x="28.0" y="349.0">- tarifa : double</text>
+<line x1="20.0" y1="362.0" x2="526.0" y2="362.0" stroke="#6c8ebf"/>
+<text x="28.0" y="379.0">+ Onibus(modelo : String, capacidadePassageiros : int, tarifa : double)</text>
+<text x="28.0" y="397.0">+ getTarifa() : double</text>
+<text x="28.0" y="415.0">+ mover() : void</text>
+<text x="28.0" y="433.0">+ exibirInformacoes() : void</text>
+<rect x="596.0" y="306.0" width="513" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="852.5" y="323.0" text-anchor="middle" font-weight="bold">Bicicleta</text>
+<line x1="596.0" y1="332.0" x2="1109.0" y2="332.0" stroke="#6c8ebf"/>
+<text x="604.0" y="349.0">- tipo : String</text>
+<line x1="596.0" y1="362.0" x2="1109.0" y2="362.0" stroke="#6c8ebf"/>
+<text x="604.0" y="379.0">+ Bicicleta(modelo : String, capacidadePassageiros : int, tipo : String)</text>
+<text x="604.0" y="397.0">+ getTipo() : String</text>
+<text x="604.0" y="415.0">+ mover() : void</text>
+<text x="604.0" y="433.0">+ exibirInformacoes() : void</text>
+</svg>

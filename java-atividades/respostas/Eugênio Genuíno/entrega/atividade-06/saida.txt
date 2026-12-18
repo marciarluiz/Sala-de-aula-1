@@ -1,0 +1,5 @@
+Forma: Circulo
+Área: 78.54
+
+Forma: Retangulo
+Área: 24.00

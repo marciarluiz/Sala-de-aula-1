@@ -1,0 +1,11 @@
+=== Gerente ===
+Nome: Carlos Silva
+Salário base: R$ 5000.00
+Bônus: R$ 1500.00
+Salário calculado: R$ 6500.00
+
+=== Vendedor ===
+Nome: Ana Souza
+Salário base: R$ 2500.00
+Comissão: R$ 800.00
+Salário calculado: R$ 3300.00

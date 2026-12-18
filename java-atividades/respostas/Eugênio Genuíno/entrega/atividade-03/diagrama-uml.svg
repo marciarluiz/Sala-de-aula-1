@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1109" height="512" viewBox="0 0 1109 512" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="273.0" y1="342.0" x2="539.6" y2="237.8" stroke="#333" stroke-width="1.5"/>
+<polygon points="554.5,232.0 542.9,246.2 536.3,229.4" fill="white" stroke="#333" stroke-width="1.5"/>
+<line x1="842.5" y1="342.0" x2="569.4" y2="237.7" stroke="#333" stroke-width="1.5"/>
+<polygon points="554.5,232.0 572.7,229.3 566.2,246.1" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="362.5" y="20.0" width="384" height="212" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="554.5" y="37.0" text-anchor="middle" font-weight="bold">Veiculo</text>
+<line x1="362.5" y1="46.0" x2="746.5" y2="46.0" stroke="#6c8ebf"/>
+<text x="370.5" y="63.0">- marca : String</text>
+<text x="370.5" y="81.0">- modelo : String</text>
+<text x="370.5" y="99.0">- ano : int</text>
+<line x1="362.5" y1="112.0" x2="746.5" y2="112.0" stroke="#6c8ebf"/>
+<text x="370.5" y="129.0">+ Veiculo(marca : String, modelo : String, ano : int)</text>
+<text x="370.5" y="147.0">+ getMarca() : String</text>
+<text x="370.5" y="165.0">+ getModelo() : String</text>
+<text x="370.5" y="183.0">+ getAno() : int</text>
+<text x="370.5" y="201.0">+ ligar() : void</text>
+<text x="370.5" y="219.0">+ exibirInformacoes() : void</text>
+<rect x="20.0" y="342.0" width="506" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="273.0" y="359.0" text-anchor="middle" font-weight="bold">Carro</text>
+<line x1="20.0" y1="368.0" x2="526.0" y2="368.0" stroke="#6c8ebf"/>
+<text x="28.0" y="385.0">- numeroPortas : int</text>
+<line x1="20.0" y1="398.0" x2="526.0" y2="398.0" stroke="#6c8ebf"/>
+<text x="28.0" y="415.0">+ Carro(marca : String, modelo : String, ano : int, numeroPortas : int)</text>
+<text x="28.0" y="433.0">+ getNumeroPortas() : int</text>
+<text x="28.0" y="451.0">+ ligar() : void</text>
+<text x="28.0" y="469.0">+ exibirInformacoes() : void</text>
+<rect x="596.0" y="342.0" width="493" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="842.5" y="359.0" text-anchor="middle" font-weight="bold">Moto</text>
+<line x1="596.0" y1="368.0" x2="1089.0" y2="368.0" stroke="#6c8ebf"/>
+<text x="604.0" y="385.0">- cilindradas : int</text>
+<line x1="596.0" y1="398.0" x2="1089.0" y2="398.0" stroke="#6c8ebf"/>
+<text x="604.0" y="415.0">+ Moto(marca : String, modelo : String, ano : int, cilindradas : int)</text>
+<text x="604.0" y="433.0">+ getCilindradas() : int</text>
+<text x="604.0" y="451.0">+ ligar() : void</text>
+<text x="604.0" y="469.0">+ exibirInformacoes() : void</text>
+</svg>
