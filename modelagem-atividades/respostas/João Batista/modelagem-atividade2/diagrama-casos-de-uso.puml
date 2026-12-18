@@ -1,0 +1,27 @@
+@startuml diagrama-casos-de-uso
+title Diagrama de Casos de Uso - Sistema de Biblioteca
+
+left to right direction
+skinparam actorStyle awesome
+
+actor "Usuário" as Usuario
+actor "Bibliotecário" as Bibliotecario
+
+rectangle "Sistema de Biblioteca" {
+  usecase "Consultar livros" as UC1
+  usecase "Realizar empréstimo" as UC2
+  usecase "Devolver exemplar" as UC3
+  usecase "Cadastrar livro e exemplares" as UC4
+  usecase "Consultar empréstimos em atraso" as UC5
+  usecase "Manter cadastro de usuários" as UC6
+}
+
+Usuario --> UC1
+Usuario --> UC2
+Usuario --> UC3
+
+Bibliotecario --> UC4
+Bibliotecario --> UC5
+Bibliotecario --> UC6
+
+@enduml

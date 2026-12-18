@@ -1,0 +1,53 @@
+@startuml diagrama-de-classes
+title Diagrama de Classes - Sistema de Biblioteca
+
+skinparam classAttributeIconSize 0
+
+class Livro {
+  - titulo : String
+  - autor : String
+  - isbn : String
+  + cadastrarLivro() : void
+  + consultarLivro(titulo : String) : void
+  + atualizarDados() : void
+}
+
+class Exemplar {
+  - codigo : int
+  - disponivel : boolean
+  + verificarDisponibilidade() : boolean
+  + marcarEmprestado() : void
+  + marcarDisponivel() : void
+}
+
+class Usuario {
+  - nome : String
+  - matricula : String
+  - autorizado : boolean
+  + consultarLivros() : void
+  + verificarAutorizacao() : boolean
+}
+
+class Emprestimo {
+  - dataEmprestimo : Date
+  - dataDevolucaoPrevista : Date
+  - dataDevolucaoReal : Date
+  + registrarEmprestimo() : void
+  + registrarDevolucao() : void
+  + calcularDataDevolucao() : Date
+  + estaAtrasado() : boolean
+}
+
+Livro "1" *-- "1..*" Exemplar : possui >
+Usuario "1" -- "0..*" Emprestimo : realiza >
+Exemplar "1" -- "0..*" Emprestimo : é objeto de >
+
+note right of Emprestimo
+  Cada empréstimo liga exatamente
+  um usuário a exatamente um exemplar.
+  Um exemplar só pode ter um
+  empréstimo ativo por vez; os demais
+  são registros do histórico.
+end note
+
+@enduml

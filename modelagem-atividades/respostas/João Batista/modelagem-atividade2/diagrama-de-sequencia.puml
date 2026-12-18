@@ -1,0 +1,26 @@
+@startuml diagrama-de-sequencia
+title Diagrama de Sequência - Realizar Empréstimo
+
+actor "Usuário" as Usuario
+participant "Sistema" as Sistema
+participant ":Exemplar" as Exemplar
+participant ":Emprestimo" as Emprestimo
+
+Usuario -> Sistema : 1: solicitarEmprestimo(exemplar)
+Sistema -> Exemplar : 2: verificarDisponibilidade()
+Exemplar --> Sistema : disponivel : boolean
+
+alt exemplar disponível
+  Sistema -> Sistema : 3: verificarAutorizacao(usuario)
+  alt usuário autorizado
+    Sistema -> Emprestimo : 4: registrarEmprestimo(usuario, exemplar)
+    Sistema -> Exemplar : 5: marcarEmprestado()
+    Sistema --> Usuario : 6: confirmarEmprestimo()
+  else usuário não autorizado
+    Sistema --> Usuario : informarNaoAutorizado()
+  end
+else exemplar indisponível
+  Sistema --> Usuario : informarIndisponibilidade()
+end
+
+@enduml
