@@ -1,0 +1,13 @@
+=== Carro ===
+Marca: Toyota
+Modelo: Corolla
+Ano: 2022
+Número de portas: 4
+Carro ligado!
+
+=== Moto ===
+Marca: Honda
+Modelo: CB 500
+Ano: 2021
+Cilindradas: 500 cc
+Moto ligada!

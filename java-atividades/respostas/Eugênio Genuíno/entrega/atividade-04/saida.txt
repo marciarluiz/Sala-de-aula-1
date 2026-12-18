@@ -1,0 +1,23 @@
+Produto: Smartphone
+Preço original: R$ 2500.00
+Desconto: R$ 250.00
+Preço final: R$ 2250.00
+Garantia: 12 meses
+
+Produto: Notebook
+Preço original: R$ 4200.00
+Desconto: R$ 420.00
+Preço final: R$ 3780.00
+Garantia: 24 meses
+
+Produto: Arroz 5kg
+Preço original: R$ 25.50
+Desconto: R$ 1.28
+Preço final: R$ 24.23
+Validade: 15/03/2027
+
+Produto: Leite integral 1L
+Preço original: R$ 6.80
+Desconto: R$ 0.34
+Preço final: R$ 6.46
+Validade: 10/01/2027

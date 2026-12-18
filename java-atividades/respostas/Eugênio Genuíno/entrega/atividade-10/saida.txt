@@ -1,0 +1,19 @@
+Modelo: Mercedes O500
+Capacidade: 40 passageiro(s)
+Tarifa: R$ 4.50
+Ônibus transportando passageiros
+
+Modelo: Volvo B270F
+Capacidade: 45 passageiro(s)
+Tarifa: R$ 5.00
+Ônibus transportando passageiros
+
+Modelo: Caloi Explorer
+Capacidade: 1 passageiro(s)
+Tipo: Montanha
+Bicicleta em movimento
+
+Modelo: Monark Barra Circular
+Capacidade: 1 passageiro(s)
+Tipo: Urbana
+Bicicleta em movimento

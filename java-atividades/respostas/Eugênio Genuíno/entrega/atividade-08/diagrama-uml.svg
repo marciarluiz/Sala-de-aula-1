@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="440" viewBox="0 0 865 440" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="198.5" y1="270.0" x2="418.0" y2="166.8" stroke="#333" stroke-width="1.5"/>
+<polygon points="432.5,160.0 421.8,175.0 414.2,158.7" fill="white" stroke="#333" stroke-width="1.5"/>
+<line x1="646.0" y1="270.0" x2="446.7" y2="167.3" stroke="#333" stroke-width="1.5"/>
+<polygon points="432.5,160.0 450.8,159.3 442.6,175.3" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="302.5" y="20.0" width="260" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="432.5" y="37.0" text-anchor="middle" font-weight="bold">Pagamento</text>
+<line x1="302.5" y1="46.0" x2="562.5" y2="46.0" stroke="#6c8ebf"/>
+<text x="310.5" y="63.0">- valor : double</text>
+<line x1="302.5" y1="76.0" x2="562.5" y2="76.0" stroke="#6c8ebf"/>
+<text x="310.5" y="93.0">+ Pagamento(valor : double)</text>
+<text x="310.5" y="111.0">+ getValor() : double</text>
+<text x="310.5" y="129.0">+ processarPagamento() : void</text>
+<text x="310.5" y="147.0">+ exibirComprovante() : void</text>
+<rect x="20.0" y="270.0" width="357" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="198.5" y="287.0" text-anchor="middle" font-weight="bold">PagamentoPix</text>
+<line x1="20.0" y1="296.0" x2="377.0" y2="296.0" stroke="#6c8ebf"/>
+<text x="28.0" y="313.0">- chavePix : String</text>
+<line x1="20.0" y1="326.0" x2="377.0" y2="326.0" stroke="#6c8ebf"/>
+<text x="28.0" y="343.0">+ PagamentoPix(valor : double, chavePix : String)</text>
+<text x="28.0" y="361.0">+ getChavePix() : String</text>
+<text x="28.0" y="379.0">+ processarPagamento() : void</text>
+<text x="28.0" y="397.0">+ exibirComprovante() : void</text>
+<rect x="447.0" y="270.0" width="398" height="140" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="646.0" y="287.0" text-anchor="middle" font-weight="bold">PagamentoCartao</text>
+<line x1="447.0" y1="296.0" x2="845.0" y2="296.0" stroke="#6c8ebf"/>
+<text x="455.0" y="313.0">- numeroParcelas : int</text>
+<line x1="447.0" y1="326.0" x2="845.0" y2="326.0" stroke="#6c8ebf"/>
+<text x="455.0" y="343.0">+ PagamentoCartao(valor : double, numeroParcelas : int)</text>
+<text x="455.0" y="361.0">+ getNumeroParcelas() : int</text>
+<text x="455.0" y="379.0">+ processarPagamento() : void</text>
+<text x="455.0" y="397.0">+ exibirComprovante() : void</text>
+</svg>

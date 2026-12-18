@@ -1,0 +1,9 @@
+=== Pagamento via Pix ===
+Pagamento via Pix realizado
+Valor: R$ 150.00
+Chave Pix: ana@email.com
+
+=== Pagamento via Cartão ===
+Pagamento via cartão realizado
+Valor: R$ 600.00
+Parcelas: 3x de R$ 200.00
